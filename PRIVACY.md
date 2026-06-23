@@ -36,5 +36,9 @@ These Services do not address anyone under the age of 13. We do not knowingly co
 ## Changes to This Privacy Policy
 We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
 
+## Data Deletion and Account Removal
+If you wish to delete your account and all associated data (including your profile, chat history, and virtual coins), you can do so directly within the app by navigating to **Profile > Settings > Delete Account**.
+Alternatively, you can request account and data deletion by contacting us directly at our support email. Upon request, we will permanently delete your personal information from our active databases.
+
 ## Contact Us
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us.
+If you have any questions or suggestions about our Privacy Policy, or if you want to request data deletion, do not hesitate to contact us.
